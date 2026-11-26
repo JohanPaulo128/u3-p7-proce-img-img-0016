@@ -1,6 +1,7 @@
 # =====================================================
 # EJEMPLO 2: SOBEL X EN EL DOMINIO DE LA FRECUENCIA
 # =====================================================
+print("Johan Paulo Aros NC 0016")
 import numpy as np
 import matplotlib.pyplot as plt
 from funciones_frecuencia_0016 import (
@@ -48,3 +49,4 @@ ejes[2].axis("off")
 plt.tight_layout()
 guardar_grafica(figura, "02_sobel_x.png")
 plt.show()
+print("Johan Paulo Aros NC 0016")

@@ -2,6 +2,7 @@
 # ARCHIVO: funciones_frecuencia_0016.py
 # PROPÓSITO: Funciones compartidas para procesamiento en frecuencia
 # =====================================================
+print("Johan Paulo Aros NC 0016")
 import numpy as np
 import cv2
 import os
@@ -71,3 +72,4 @@ def guardar_grafica(figura, nombre_archivo):
     ruta = os.path.join(carpeta, nombre_archivo)
     figura.savefig(ruta, dpi=150, bbox_inches="tight")
     print(f"✅ Imagen guardada correctamente en: {ruta}")
+    print("Johan Paulo Aros NC 0016")
